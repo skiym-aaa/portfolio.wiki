@@ -1,0 +1,1 @@
+・GitHub上でREADMEを更新したら、`git pull origin master`。
